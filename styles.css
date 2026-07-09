@@ -97,6 +97,10 @@ header h1 {
     letter-spacing: 0.5px;
 }
 
+.standings-table th:nth-child(2) {
+    text-align: left;
+}
+
 .standings-table td {
     padding: 12px 15px;
     text-align: center;
